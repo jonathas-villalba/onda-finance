@@ -1,0 +1,120 @@
+import type { DashboardSnapshot, Transaction, User } from '@/types'
+
+export const DEMO_CREDENTIALS = {
+  email: 'demo@onda.com',
+  password: '123456',
+}
+
+export const DEMO_USER: User = {
+  id: 'user-demo',
+  name: 'Marina Costa',
+  email: DEMO_CREDENTIALS.email,
+}
+
+export const INITIAL_TRANSACTIONS: Transaction[] = [
+  {
+    id: 'tx-1',
+    type: 'income',
+    title: 'Salario mensal',
+    description: 'Credito referente ao salario de marco',
+    amount: 8600,
+    category: 'Renda',
+    counterparty: 'Onda Labs',
+    createdAt: '2026-03-30T09:00:00.000Z',
+  },
+  {
+    id: 'tx-2',
+    type: 'expense',
+    title: 'Aluguel',
+    description: 'Pagamento recorrente do apartamento',
+    amount: 2400,
+    category: 'Moradia',
+    counterparty: 'Residencial Aurora',
+    createdAt: '2026-03-29T12:45:00.000Z',
+  },
+  {
+    id: 'tx-3',
+    type: 'expense',
+    title: 'Mercado',
+    description: 'Compras da semana',
+    amount: 387.42,
+    category: 'Alimentacao',
+    counterparty: 'Emporio Central',
+    createdAt: '2026-03-28T18:10:00.000Z',
+  },
+  {
+    id: 'tx-4',
+    type: 'income',
+    title: 'Pix recebido',
+    description: 'Reembolso do jantar de sexta',
+    amount: 146.9,
+    category: 'Reembolso',
+    counterparty: 'Bianca Ferreira',
+    createdAt: '2026-03-28T01:15:00.000Z',
+  },
+  {
+    id: 'tx-5',
+    type: 'expense',
+    title: 'Streaming',
+    description: 'Assinatura mensal do plano premium',
+    amount: 39.9,
+    category: 'Assinaturas',
+    counterparty: 'VideoGo',
+    createdAt: '2026-03-26T13:30:00.000Z',
+  },
+  {
+    id: 'tx-6',
+    type: 'expense',
+    title: 'Restaurante',
+    description: 'Jantar com clientes',
+    amount: 214.5,
+    category: 'Alimentacao',
+    counterparty: 'Bistro Norte',
+    createdAt: '2026-03-25T21:00:00.000Z',
+  },
+  {
+    id: 'tx-7',
+    type: 'income',
+    title: 'Rendimento',
+    description: 'Rendimento automatico da conta',
+    amount: 72.34,
+    category: 'Investimentos',
+    counterparty: 'Reserva Onda',
+    createdAt: '2026-03-24T07:30:00.000Z',
+  },
+  {
+    id: 'tx-8',
+    type: 'expense',
+    title: 'Uber',
+    description: 'Deslocamento para reuniao',
+    amount: 31.88,
+    category: 'Transporte',
+    counterparty: 'Uber',
+    createdAt: '2026-03-23T11:22:00.000Z',
+  },
+  {
+    id: 'tx-9',
+    type: 'expense',
+    title: 'Farmacia',
+    description: 'Medicamentos e itens de higiene',
+    amount: 89.7,
+    category: 'Saude',
+    counterparty: 'Farmacia Viva',
+    createdAt: '2026-03-21T16:40:00.000Z',
+  },
+  {
+    id: 'tx-10',
+    type: 'income',
+    title: 'Freelance',
+    description: 'Projeto de consultoria expressa',
+    amount: 1250,
+    category: 'Extra',
+    counterparty: 'Studio Cais',
+    createdAt: '2026-03-20T15:00:00.000Z',
+  },
+]
+
+export const INITIAL_DASHBOARD_SNAPSHOT: DashboardSnapshot = {
+  balance: 10906.84,
+  transactions: INITIAL_TRANSACTIONS,
+}
